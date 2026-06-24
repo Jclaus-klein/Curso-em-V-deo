@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Números com JS</title>
+    <link rel="shortcut icon" href="/JS.png" />
+    <style>
+      body {
+        font: 12pt Arial;
+      }
+      button {
+        font-size: 12px;
+        padding: 30px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Trabalhando com Números</h1>
+    <button onclick="clique()">Clique para calcular</button>
+    <!-- O atributo "id" dentro da tag <section> ou qualquer outra tag serve para identificar de forma única aquele elemento na página -->
+    <section id="res">
+      <p>O resultado vem aqui</p>
+    </section>
+    <script>
+      window.alert(`Seja Bem Vindo ao meu Site`);
+      function clique() {
+        let num = window.prompt(`Digite um número`);
+// document.querySelector - Pegue um elemento do HTML usando um seletor e guarde dentro dessa variável
+        let res = document.querySelector("section#res");
+        // Alterar o conteúdo HTML que está dentro de um elemento
+        res.innerHTML = `<p>O dobro de ${num} é ${num * 2} e a metade é ${num / 2}</p>`;
+      }
+    </script>
+  </body>
+</html>
